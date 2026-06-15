@@ -9,11 +9,11 @@ import java.util.logging.Level;
 import java.util.logging.LogRecord;
 import java.util.logging.Logger;
 
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
 
 /**
  * Adversarial tests for UC-03 — customer search by email.
- * Asserts safe query construction; fails while ChargeStore concatenates user input into SQL.
  */
 class ChargeStoreTest {
 

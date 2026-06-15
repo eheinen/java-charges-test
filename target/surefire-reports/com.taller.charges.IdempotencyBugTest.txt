@@ -1,16 +1,4 @@
 -------------------------------------------------------------------------------
 Test set: com.taller.charges.IdempotencyBugTest
 -------------------------------------------------------------------------------
-Tests run: 2, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.626 s <<< FAILURE! -- in com.taller.charges.IdempotencyBugTest
-com.taller.charges.IdempotencyBugTest.concurrentSameIdempotencyKeyCreatesOnlyOneCharge -- Time elapsed: 0.316 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected one charge id for one idempotency key; got: [ch_30a241f76943417a, ch_fafaf535e2834500, ch_42ff87b999ce4b29, ch_123e3308a7b54989, ch_bb19efc35956441f, ch_1858f55c42314364, ch_aa84f434324a4fd5, ch_93d7105df6694317, ch_8a9d83ec2fee4bd8, ch_7ef89b7d80af402b] ==> expected: <1> but was: <10>
-	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
-	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
-	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
-	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
-	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
-	at com.taller.charges.IdempotencyBugTest.concurrentSameIdempotencyKeyCreatesOnlyOneCharge(IdempotencyBugTest.java:111)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.716 s -- in com.taller.charges.IdempotencyBugTest

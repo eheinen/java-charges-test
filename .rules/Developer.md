@@ -50,6 +50,8 @@ Preserves API contracts
 Maintains data integrity
 Handles errors properly
 Required Output Format
+Check for unused variables and constants and remove them
+Check for unused imports and remove them
 Root Cause
 
 One or two sentences explaining why the problem occurred.
